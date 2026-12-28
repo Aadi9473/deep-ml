@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:17:52.523Z",
+  "generated_at": "2026-12-28T14:45:03.521Z",
   "items": {
     "problem:988": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-27T16:17:30.747Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:989": {
+      "kind": "problem",
+      "id": "989",
+      "title": "MLP Character-Level Language Model Forward Pass",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/989",
+      "path": "problems/0989-mlp-character-level-language-model-forward-pass",
+      "first_solved_at": "2026-12-28T14:44:43.953Z",
+      "last_pushed_at": "2026-12-28T14:44:43.953Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
