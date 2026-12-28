@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:45:03.521Z",
+  "generated_at": "2026-12-28T15:00:55.542Z",
   "items": {
     "problem:988": {
       "kind": "problem",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-28T14:44:43.953Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:991": {
+      "kind": "problem",
+      "id": "991",
+      "title": "Sample from MLP Character Language Model",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/991",
+      "path": "problems/0991-sample-from-mlp-character-language-model",
+      "first_solved_at": "2026-12-28T15:00:35.969Z",
+      "last_pushed_at": "2026-12-28T15:00:35.969Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
